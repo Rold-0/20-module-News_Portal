@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<html><body>
+<h1>Новости</h1>
+{% for post in posts %}<div><h2>{{ post.title }}</h2><p>{{ post.content }}</p></div>{% empty %}<p>Нет постов.</p>{% endfor %}
+<a href='{% url "news:post_add" %}'>Добавить пост</a>
+</body></html>

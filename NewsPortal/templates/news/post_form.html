@@ -1,0 +1,5 @@
+<!DOCTYPE html>
+<html><body>
+<h1>{% if form.instance.pk %}Редактирование{% else %}Создание{% endif %} поста</h1>
+<form method='post'>{% csrf_token %}{{ form.as_p }}<button type='submit'>Сохранить</button></form>
+</body></html>

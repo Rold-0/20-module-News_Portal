@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<html><body>
+<h1>Регистрация</h1>
+<form method='post' action='{% url "account_signup" %}'>{% csrf_token %}{{ form.as_p }}
+<button type='submit'>Зарегистрироваться</button></form>
+</body></html>
